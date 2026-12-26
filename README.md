@@ -145,3 +145,4 @@ See the [Integrations & MCP documentation](https://docs.sink.cool/integrations/)
 ---
 
 <sub>Contributing or developing locally? See [AGENTS.md](./AGENTS.md) and [DESIGN.md](./DESIGN.md).</sub>
+
